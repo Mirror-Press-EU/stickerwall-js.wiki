@@ -14,4 +14,12 @@ Um den Kompletten Umfang des "Red-Wire" Projektes zu ermöglichen, benötigt es 
 #Ziele
 Der Fokus soll sich in diesem Projekt, viel mehr den Daten widmen und auch den Verlauf/Zustände, dokumentiert.
 
+*
+*
+
+#Anwendungen
+* Importiere StickerWall in deinem Projekt
+* Erstelle eine Server-Client Projekt und binde StickerWall ein um Team Projekte zu ermöglichen
+* Verwende StickerWall mittels KeyFrames um eine Präsentation vorzuführen
+
 (mit nachvollziehbarer Herkunft)
